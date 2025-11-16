@@ -1,0 +1,116 @@
+{
+  "generate_answer": {
+    "lm": null,
+    "traces": [],
+    "train": [],
+    "demos": [
+      {
+        "augmented": true,
+        "attribute_name": "Diameter",
+        "list_of_attribute_values": "8mm, 1.2cm, 1cm, 6mm",
+        "category_breadcrumb": "Abrasives > Deburring Abrasives & Tools> Deburring Blades",
+        "rationale": "Attribute Display Name: Blade Diameter",
+        "attribute_display_name": "Blade Diameter"
+      },
+      {
+        "augmented": true,
+        "attribute_name": "Voltage",
+        "list_of_attribute_values": "1.5V, 9V",
+        "category_breadcrumb": "Computers & Electronics > Batteries & Chargers > Alkaline Batteries",
+        "rationale": "Attribute Display Name: Battery Voltage",
+        "attribute_display_name": "Battery Voltage"
+      },
+      {
+        "augmented": true,
+        "attribute_name": "Capacity",
+        "list_of_attribute_values": "3.25L, 800ml, 0.7L",
+        "category_breadcrumb": "Cleaning & Hygiene > Hair & Skin Care > Hand Soap & Lotion Dispensers",
+        "rationale": "Attribute Display Name: Dispenser Capacity",
+        "attribute_display_name": "Dispenser Capacity"
+      },
+      {
+        "augmented": true,
+        "attribute_name": "Depth",
+        "list_of_attribute_values": "8mm, 200mm, 20cm, 6mm",
+        "category_breadcrumb": "Cleaning & Hygiene > Hair & Skin Care > Hand Soap & Lotion Dispensers",
+        "rationale": "Attribute Display Name: Dispenser Depth",
+        "attribute_display_name": "Dispenser Depth"
+      },
+      {
+        "attribute_name": "Width",
+        "list_of_attribute_values": "55mm, 60mm, 35mm",
+        "category_breadcrumb": "Office Supplies & Packaging > Packaging > Packing Tape & Dispensers",
+        "attribute_display_name": "Tape Width"
+      },
+      {
+        "attribute_name": "Size",
+        "category_breadcrumb": "Tools & Machining > Hand Tools > Hammers and Striking Tools > Mallets",
+        "attribute_display_name": "Mallet Size"
+      },
+      {
+        "attribute_name": "Length",
+        "list_of_attribute_values": "55mm, 60mm, 35mm",
+        "category_breadcrumb": "Abrasives > Deburring Abrasives & Tools> Deburring Blades",
+        "attribute_display_name": "Blade Length"
+      },
+      {
+        "attribute_name": "Capacity",
+        "list_of_attribute_values": "40L, 90L, 100L",
+        "category_breadcrumb": "Cleaning & Hygiene > Waste & Recycling > Waste Bins",
+        "attribute_display_name": "Bin Capacity"
+      },
+      {
+        "attribute_name": "Size",
+        "list_of_attribute_values": "55mm, 60mm, 35mm",
+        "category_breadcrumb": "\u201cPower Transmission & Flow Control > Fluids & Lubricants > Greases",
+        "attribute_display_name": "Container Size"
+      },
+      {
+        "attribute_name": "Material",
+        "list_of_attribute_values": "Plastic, PVC, Steel, Polyester, Nylon",
+        "category_breadcrumb": "Office Supplies & Packaging > Packaging > Packing Tape & Dispensers",
+        "attribute_display_name": "Tape Material"
+      },
+      {
+        "attribute_name": "Capacity",
+        "list_of_attribute_values": "40L, 90L, 100L",
+        "category_breadcrumb": "Cleaning & Hygiene > Waste & Recycling > Waste Sacks",
+        "attribute_display_name": "Sack Capacity"
+      },
+      {
+        "attribute_name": "Material",
+        "list_of_attribute_values": "Polythene",
+        "category_breadcrumb": "Cleaning & Hygiene > Waste & Recycling > Waste Sacks",
+        "attribute_display_name": "Bin Material"
+      },
+      {
+        "attribute_name": "Radius",
+        "list_of_attribute_values": "8mm, 1.2cm, 1cm, 6mm",
+        "category_breadcrumb": "Abrasives > Deburring Abrasives & Tools> Deburring Blades",
+        "attribute_display_name": "Blade Radius"
+      },
+      {
+        "attribute_name": "Length",
+        "list_of_attribute_values": "55mm, 60mm, 35mm",
+        "category_breadcrumb": "Office Supplies & Packaging > Packaging > Packing Tape & Dispensers",
+        "attribute_display_name": "Tape Length"
+      },
+      {
+        "attribute_name": "Size",
+        "list_of_attribute_values": "XXL, XL, M, S, XS, L",
+        "category_breadcrumb": "Safety > Personal Protection & Clothing > Clothing & Workwear > General Work Clothing > T-Shirts, Vests & Polo Shirts",
+        "attribute_display_name": "T-Shirts Size"
+      },
+      {
+        "attribute_name": "Colour",
+        "list_of_attribute_values": "White, Blue, Black, Yellow",
+        "category_breadcrumb": "Cleaning & Hygiene > Waste & Recycling > Waste Sacks",
+        "attribute_display_name": "Sack Colour"
+      }
+    ],
+    "signature_instructions": "Suggest attribute display name",
+    "signature_prefix": "Attribute Display Name:",
+    "extended_signature_instructions": "Suggest attribute display name",
+    "extended_signature_prefix": "Attribute Display Name:"
+  }
+}

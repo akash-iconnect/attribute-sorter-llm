@@ -1,0 +1,99 @@
+{
+    "inputs": [
+        {
+          "attribute_name": "Size",
+          "list_of_attribute_values": "XXL, XL, M, S, XS, L",
+          "category_breadcrumb": "Safety > Personal Protection & Clothing > Clothing & Workwear > General Work Clothing > T-Shirts, Vests & Polo Shirts",
+          "attribute_display_name": "T-Shirts Size"
+        },
+        {
+           "attribute_name":"Length",
+           "list_of_attribute_values": "55mm, 60mm, 35mm",
+           "category_breadcrumb":"Abrasives > Deburring Abrasives & Tools> Deburring Blades",
+           "attribute_display_name":"Blade Length"
+        },
+        {
+           "attribute_name":"Diameter",
+           "list_of_attribute_values": "8mm, 1.2cm, 1cm, 6mm",
+           "category_breadcrumb":"Abrasives > Deburring Abrasives & Tools> Deburring Blades",
+           "attribute_display_name":"Blade Diameter"
+        },
+        {
+           "attribute_name":"Radius",
+           "list_of_attribute_values": "8mm, 1.2cm, 1cm, 6mm",
+           "category_breadcrumb":"Abrasives > Deburring Abrasives & Tools> Deburring Blades",
+           "attribute_display_name":"Blade Radius"
+        },
+        {
+           "attribute_name":"Voltage",
+           "list_of_attribute_values": "1.5V, 9V",
+           "category_breadcrumb":"Computers & Electronics > Batteries & Chargers > Alkaline Batteries",
+           "attribute_display_name":"Battery Voltage"
+        },
+        {
+           "attribute_name":"Capacity",
+           "list_of_attribute_values": "3.25L, 800ml, 0.7L",
+           "category_breadcrumb":"Cleaning & Hygiene > Hair & Skin Care > Hand Soap & Lotion Dispensers",
+           "attribute_display_name":"Dispenser Capacity"
+        },
+        {
+           "attribute_name":"Depth",
+           "list_of_attribute_values": "8mm, 200mm, 20cm, 6mm",
+           "category_breadcrumb":"Cleaning & Hygiene > Hair & Skin Care > Hand Soap & Lotion Dispensers",
+           "attribute_display_name":"Dispenser Depth"
+        },
+        {
+           "attribute_name":"Width",
+           "list_of_attribute_values": "55mm, 60mm, 35mm",
+           "category_breadcrumb":"Office Supplies & Packaging > Packaging > Packing Tape & Dispensers",
+           "attribute_display_name":"Tape Width"
+        },
+        {
+           "attribute_name":"Length",
+           "list_of_attribute_values": "55mm, 60mm, 35mm",
+           "category_breadcrumb":"Office Supplies & Packaging > Packaging > Packing Tape & Dispensers",
+           "attribute_display_name":"Tape Length"
+        },
+        {
+           "attribute_name":"Material",
+           "list_of_attribute_values": "Plastic, PVC, Steel, Polyester, Nylon",
+           "category_breadcrumb":"Office Supplies & Packaging > Packaging > Packing Tape & Dispensers",
+           "attribute_display_name":"Tape Material"
+        },
+        {
+           "attribute_name":"Size",
+           "category_breadcrumb":"Tools & Machining > Hand Tools > Hammers and Striking Tools > Mallets",
+           "attribute_display_name":"Mallet Size"
+        },
+        {
+           "attribute_name":"Size",
+           "list_of_attribute_values": "55mm, 60mm, 35mm",
+           "category_breadcrumb":"“Power Transmission & Flow Control > Fluids & Lubricants > Greases",
+           "attribute_display_name":"Container Size"
+        },
+        {
+           "attribute_name":"Capacity",
+           "list_of_attribute_values": "40L, 90L, 100L",
+           "category_breadcrumb":"Cleaning & Hygiene > Waste & Recycling > Waste Sacks",
+           "attribute_display_name":"Sack Capacity"
+        },
+        {
+           "attribute_name":"Colour",
+           "list_of_attribute_values": "White, Blue, Black, Yellow",
+           "category_breadcrumb":"Cleaning & Hygiene > Waste & Recycling > Waste Sacks",
+           "attribute_display_name":"Sack Colour"
+        },
+        {
+           "attribute_name":"Capacity",
+           "list_of_attribute_values": "40L, 90L, 100L",
+           "category_breadcrumb":"Cleaning & Hygiene > Waste & Recycling > Waste Bins",
+           "attribute_display_name":"Bin Capacity"
+        },
+        {
+           "attribute_name":"Material",
+           "list_of_attribute_values": "Polythene",
+           "category_breadcrumb":"Cleaning & Hygiene > Waste & Recycling > Waste Sacks",
+           "attribute_display_name":"Bin Material"
+        }
+    ]
+  }

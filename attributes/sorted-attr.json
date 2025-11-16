@@ -1,0 +1,28 @@
+{
+    "inputs": [
+      {
+        "attribute_name": "Size",
+        "list_of_attribute_values": "XXL, XL, M, S, XS, L",
+        "ordered_list_of_attribute_values": "XS, S, M, L, XL, XXL",
+        "category_breadcrumb": "Safety > Personal Protection & Clothing > Clothing & Workwear > General Work Clothing > T-Shirts, Vests & Polo Shirts"
+      },
+      {
+        "attribute_name": "Color",
+        "list_of_attribute_values": "Red, Blue, Green, Yellow, Black, White",
+        "ordered_list_of_attribute_values": "Black, Blue, Green, Red, White, Yellow",
+        "category_breadcrumb": "Safety > Personal Protection & Clothing > Gloves & Hand Protection > Gloves > Welding Gloves"
+      },
+      {
+        "attribute_name": "Brand",
+        "list_of_attribute_values": "Nike, Adidas, Puma, Reebok, Fila, New Balance",
+        "ordered_list_of_attribute_values": "Adidas, Fila, New Balance, Nike, Puma, Reebok",
+        "category_breadcrumb": "Safety > Personal Protection & Clothing > Footwear > Casual Shoes"
+      },
+      {
+        "attribute_name": "Thread Length",
+        "list_of_attribute_values": "1m, 90mm, 1.1m, 3ft",
+        "ordered_list_of_attribute_values": "90mm, 3ft, 1m, 1.1m",
+        "category_breadcrumb": "Fasteners > Screws & Bolts > Hexagon Head Bolts"
+      }
+    ]
+  }

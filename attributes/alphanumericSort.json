@@ -1,0 +1,40 @@
+{
+    "inputs": [
+      {
+        "attribute_name": "Size",
+        "list_of_attribute_values": "XXL, XL, M, S, XS, L",
+        "category_breadcrumb": "Safety > Personal Protection & Clothing > Clothing & Workwear > General Work Clothing > T-Shirts, Vests & Polo Shirts",
+        "is_alpha_numeric_sort": "false"
+      },
+      {
+        "attribute_name": "Color",
+        "list_of_attribute_values": "Red, Blue, Green, Yellow, Black, White",
+        "category_breadcrumb": "Safety > Personal Protection & Clothing > Gloves & Hand Protection > Gloves > Welding Gloves",
+        "is_alpha_numeric_sort": "true"
+      },
+      {
+        "attribute_name": "Brand",
+        "list_of_attribute_values": "Nike, Adidas, Puma, Reebok, Fila, New Balance",
+        "category_breadcrumb": "Safety > Personal Protection & Clothing > Footwear > Casual Shoes",
+        "is_alpha_numeric_sort": "true"
+      },
+      {
+        "attribute_name": "Thread Length",
+        "list_of_attribute_values": "1m, 90mm, 1.1m, 3ft",
+        "category_breadcrumb": "Fasteners > Screws & Bolts > Hexagon Head Bolts",
+        "is_alpha_numeric_sort": "false"
+      },
+      {
+        "attribute_name": "Recommended Amperage",
+        "list_of_attribute_values": "1, 33, 44, 5, 12",
+        "category_breadcrumb": "Welding, Brazing & Soldering>Welders>ARC Welding>ARC Welding Electrodes",
+        "is_alpha_numeric_sort": "true"
+      },
+      {
+        "attribute_name": "Classification",
+        "list_of_attribute_values": "EN ISO 14343-A, W 19 12 3 L, SFA/AWS A5.9, ER316L,EN ISO 17672 Al12,EN ISO 14343 19 9 L,EN ISO 18273 S Al 5356 (AlMg5),AWS/ASME SFA5.1: E7018,BS:2901 308S92,SFA/AWS A5.1:E7018 H4 R,Lloyds Certificate BGK0610002/02,AWS ER-316L,EN ISO 18273:S Al Z (AlSi7MgTi),EN ISO 18273:S Al 5356  (AlMg5Cr(A)), SFA/AWS A5.10:R5356,BS 2901:2:1990",
+        "category_breadcrumb": "Welding, Brazing & Soldering>Welders>ARC Welding>ARC Welding Electrodes",
+        "is_alpha_numeric_sort": "true"
+      }
+    ]
+  }

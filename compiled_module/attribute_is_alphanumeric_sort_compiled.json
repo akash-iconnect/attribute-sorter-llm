@@ -1,0 +1,53 @@
+{
+  "is_alpha_numeric_sort": {
+    "lm": null,
+    "traces": [],
+    "train": [],
+    "demos": [
+      {
+        "augmented": true,
+        "attribute_name": "Brand",
+        "list_of_attribute_values": "Nike, Adidas, Puma, Reebok, Fila, New Balance",
+        "category_breadcrumb": "Safety > Personal Protection & Clothing > Footwear > Casual Shoes",
+        "rationale": "produce the is_alpha_numeric_sort.\n\nThe attribute \"Brand\" is a textual attribute, and textual attributes are typically sorted alphanumerically by default, unless there is a specific reason to sort them differently. However, in this case, there doesn't seem to be any logical ordering requirement mentioned in the given list of values or the category breadcrumb. Therefore, it is safe to assume that the \"Brand\" attribute values should be sorted alphanumerically.\n\nAttribute Name: Brand\nList Of Attribute Values: Nike, Adidas, Puma, Reebok, Fila, New Balance\nCategory Breadcrumb: Safety > Personal Protection & Clothing > Footwear > Casual Shoes",
+        "is_alpha_numeric_sort": "true"
+      },
+      {
+        "augmented": true,
+        "attribute_name": "Thread Length",
+        "list_of_attribute_values": "1m, 90mm, 1.1m, 3ft",
+        "category_breadcrumb": "Fasteners > Screws & Bolts > Hexagon Head Bolts",
+        "rationale": "determine whether the list \"Thread Length\" should be sorted alphanumerically or if it requires a custom logical ordering.\n\nFirst, we identify the attribute name \"Thread Length\". This attribute represents a measurement, and measurements typically do not follow a standard alphanumeric sorting order. Instead, they usually follow a specific numerical order based on their units or values. In this case, the units are \"m\" for meters and \"ft\" for feet.\n\nTherefore, the \"Thread Length\" attribute should be sorted numerically, not alphanumerically.",
+        "is_alpha_numeric_sort": "false"
+      },
+      {
+        "attribute_name": "Classification",
+        "list_of_attribute_values": "EN ISO 14343-A, W 19 12 3 L, SFA\/AWS A5.9, ER316L,EN ISO 17672 Al12,EN ISO 14343 19 9 L,EN ISO 18273 S Al 5356 (AlMg5),AWS\/ASME SFA5.1: E7018,BS:2901 308S92,SFA\/AWS A5.1:E7018 H4 R,Lloyds Certificate BGK0610002\/02,AWS ER-316L,EN ISO 18273:S Al Z (AlSi7MgTi),EN ISO 18273:S Al 5356  (AlMg5Cr(A)), SFA\/AWS A5.10:R5356,BS 2901:2:1990",
+        "category_breadcrumb": "Welding, Brazing & Soldering>Welders>ARC Welding>ARC Welding Electrodes",
+        "is_alpha_numeric_sort": "true"
+      },
+      {
+        "attribute_name": "Size",
+        "list_of_attribute_values": "XXL, XL, M, S, XS, L",
+        "category_breadcrumb": "Safety > Personal Protection & Clothing > Clothing & Workwear > General Work Clothing > T-Shirts, Vests & Polo Shirts",
+        "is_alpha_numeric_sort": "false"
+      },
+      {
+        "attribute_name": "Recommended Amperage",
+        "list_of_attribute_values": "1, 33, 44, 5, 12",
+        "category_breadcrumb": "Welding, Brazing & Soldering>Welders>ARC Welding>ARC Welding Electrodes",
+        "is_alpha_numeric_sort": "true"
+      },
+      {
+        "attribute_name": "Color",
+        "list_of_attribute_values": "Red, Blue, Green, Yellow, Black, White",
+        "category_breadcrumb": "Safety > Personal Protection & Clothing > Gloves & Hand Protection > Gloves > Welding Gloves",
+        "is_alpha_numeric_sort": "true"
+      }
+    ],
+    "signature_instructions": "Determines if the given list of attribute values should be sorted in \n    alphanumeric order or requires a different logical ordering.",
+    "signature_prefix": "Is Alpha Numeric Sort:",
+    "extended_signature_instructions": "Determines if the given list of attribute values should be sorted in \n    alphanumeric order or requires a different logical ordering.",
+    "extended_signature_prefix": "Is Alpha Numeric Sort:"
+  }
+}

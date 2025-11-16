@@ -1,0 +1,43 @@
+{
+  "generate_answer": {
+    "lm": null,
+    "traces": [],
+    "train": [],
+    "demos": [
+      {
+        "augmented": true,
+        "attribute_name": "Size",
+        "list_of_attribute_values": "XXL, XL, M, S, XS, L",
+        "category_breadcrumb": "Safety > Personal Protection & Clothing > Clothing & Workwear > General Work Clothing > T-Shirts, Vests & Polo Shirts",
+        "rationale": "XS, S, M, L, XL, XXL",
+        "ordered_list_of_attribute_values": "XS, S, M, L, XL, XXL"
+      },
+      {
+        "augmented": true,
+        "attribute_name": "Color",
+        "list_of_attribute_values": "Red, Blue, Green, Yellow, Black, White",
+        "category_breadcrumb": "Safety > Personal Protection & Clothing > Gloves & Hand Protection > Gloves > Welding Gloves",
+        "rationale": "Ordered List Of Attribute Values: Black, Blue, Green, Red, White, Yellow",
+        "ordered_list_of_attribute_values": "Black, Blue, Green, Red, White, Yellow"
+      },
+      {
+        "augmented": true,
+        "attribute_name": "Brand",
+        "list_of_attribute_values": "Nike, Adidas, Puma, Reebok, Fila, New Balance",
+        "category_breadcrumb": "Safety > Personal Protection & Clothing > Footwear > Casual Shoes",
+        "rationale": "Adidas, Fila, New Balance, Nike, Puma, Reebok",
+        "ordered_list_of_attribute_values": "Adidas, Fila, New Balance, Nike, Puma, Reebok"
+      },
+      {
+        "augmented": true,
+        "attribute_name": "Thread Length",
+        "list_of_attribute_values": "1m, 90mm, 1.1m, 3ft",
+        "category_breadcrumb": "Fasteners > Screws & Bolts > Hexagon Head Bolts",
+        "rationale": "Ordered List Of Attribute Values: 90mm, 3ft, 1m, 1.1m",
+        "ordered_list_of_attribute_values": "90mm, 3ft, 1m, 1.1m"
+      }
+    ],
+    "signature_instructions": "Sort Attributes into logical ascending order. Return only the sorted list of attribute values without adding any extra information. Do not repeat the attribute name, do not include any text other than the sorted list.",
+    "signature_prefix": "Ordered List Of Attribute Values:"
+  }
+}
